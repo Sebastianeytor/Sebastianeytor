@@ -26,7 +26,7 @@
 
 ## 🛠️ Mi Stack Tecnológico
 
-### 💻 Lenguajes de Progrmación
+### 💻 Lenguajes de Programación
 <p align="center"> 
   <a href="#"><img alt="Java" src="https://img.shields.io/badge/Java-%23007396.svg?style=plastic&logo=java&logoColor=white"></a> &emsp;
   <a href="#"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?style=plastic&logo=javascript&logoColor=black"></a> &emsp;
